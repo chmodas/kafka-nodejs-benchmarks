@@ -1,0 +1,34 @@
+{
+  "name": "kafka-nodejs-benchmarks",
+  "version": "0.1.0",
+  "description": "Latency-focused benchmarks comparing kafkajs, node-rdkafka, and @confluentinc/kafka-javascript",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "runner": "node --import tsx src/runner.ts",
+    "report": "node --import tsx src/reporting.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "fmt": "biome format --write .",
+    "lint": "biome check ."
+  },
+  "dependencies": {
+    "@confluentinc/kafka-javascript": "1.9.0",
+    "@kafkajs/zstd": "0.1.1",
+    "hdr-histogram-js": "3.0.0",
+    "kafkajs": "2.2.4",
+    "kafkajs-lz4": "1.2.1",
+    "node-rdkafka": "3.6.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.4.15",
+    "@types/node": "25.8.0",
+    "tsx": "4.22.1",
+    "typescript": "6.0.3",
+    "vitest": "4.1.6"
+  }
+}
